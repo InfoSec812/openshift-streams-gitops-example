@@ -1,0 +1,14 @@
+operators-installer:
+  operators:
+  - channel: latest
+    installPlanApproval: Manual
+    name: streams-for-apache-kafka-operator
+    source: redhat-operators
+    sourceNamespace: openshift-marketplace
+    startingCsv: amq-streams-console-rhel9-operator.v3.2.2-9
+    csv: amq-streams-console-rhel9-operator.v3.2.3
+    namespace: openshift-streams-operator
+  
+  operatorGroups:
+  - name: openshift-streams-operator
+    createNamespace: true
