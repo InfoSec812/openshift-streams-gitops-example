@@ -28,4 +28,5 @@ jobs:
           image: registry.redhat.io/amq-streams/strimzi-operator-bundle:3.2.2-10
           path: /manifests/*.crd.yaml
           destination: dist
+          shell: /bin/sh
       
